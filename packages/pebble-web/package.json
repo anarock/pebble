@@ -1,6 +1,6 @@
 {
   "name": "pebble-web",
-  "version": "2.27.2",
+  "version": "3.0.0-alpha.2",
   "author": "ritz078 <rkritesh078@gmail.com>",
   "license": "MIT",
   "main": "dist/pebble-web.js",
@@ -37,7 +37,7 @@
     "react-calendar": "^2.19.2",
     "react-ink": "^6.4.0",
     "react-popper": "^1.3.6",
-    "react-spring": "^8.0.27",
+    "react-spring": "^9.7.4",
     "rheostat": "2.2.0",
     "rifm": "^0.12.0",
     "scroll-into-view-if-needed": "^2.2.25",
