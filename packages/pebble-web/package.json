@@ -44,7 +44,7 @@
     "utility-types": "^3.10.0"
   },
   "devDependencies": {
-    "pebble-shared": "^2.27.1"
+    "pebble-shared": "^2.27.4"
   },
   "greenkeeper": {
     "ignore": [
